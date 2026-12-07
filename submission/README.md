@@ -11,7 +11,7 @@ Trạng thái: gói kết quả đã gom, QC Hold, còn review thủ công và p
 | Nguyễn Đăng Khoa | 2A202603168 | Nhóm trưởng, phụ trách review/phân xử và QC/gom bài, chưa hoàn tất phân xử. |
 | Trịnh Xuân Toàn | 2A202603121 | Gán c1 và landmark c1. |
 | Phạm Văn Hùng | 2A202603161 | Gán c2 và landmark c2. |
-| Lê Đức Lượng | 2A202603137 | Gán c3 và landmark c2 theo report đã điền, cần nhóm đối chiếu lại phân công landmark. |
+| Lê Đức Lượng | 2A202603137 | Gán c3 và landmark c2 theo report đã điền |
 | Bùi Văn Thắng | 2A202603150 | Gán độc lập c1 và 3 ảnh tổng hợp. |
 
 Coding agent hỗ trợ xuất/chuẩn hóa/QC, sửa group, nhãn lông mày, role mặt và hai event ngắn theo yêu cầu nhóm. Không tự ký review hình ảnh hoặc đo accuracy từ gold.
