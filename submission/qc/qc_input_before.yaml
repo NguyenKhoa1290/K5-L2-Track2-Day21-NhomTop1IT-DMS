@@ -1,0 +1,20 @@
+layers:
+- name: A_state_frames
+  sample_n: 0
+  confirmed_errors: 0
+- name: A_landmark_points
+  sample_n: 0
+  confirmed_errors: 0
+- name: B_events
+  sample_n: 0
+  confirmed_errors: 0
+permission_ok: true
+reference_ok: false
+guideline_ok: true
+coverage_ok: true
+review_complete: false
+notes:
+- No complete manually adjudicated sample; sample_n=0 means not evaluated, not zero
+  defects.
+- 'Automatic coverage: 1440 state frames and 600 landmark points.'
+- Unresolved visibility and c1 agreement require human review.

@@ -1,0 +1,20 @@
+{
+  "scope": "final-01 snapshot in submission/exports/after",
+  "reviewed_at": "2026-12-07T21:40:26+07:00",
+  "reviewer": "Codex (automated evidence audit)",
+  "decision": "Hold",
+  "form_rows": 54,
+  "results": {
+    "pass": 26,
+    "fail": 28
+  },
+  "meaning_of_fail": "Thiếu bằng chứng nghiệm thu hoặc còn flag chưa phân xử, không tự động là nhãn sai.",
+  "human_visual_signoff": false,
+  "reference_adjudicated": false,
+  "error_rates": "not_evaluated",
+  "notes": [
+    "Không có ô result trống.",
+    "Không sửa nhãn CVAT trong lượt hoàn thiện phiếu.",
+    "Phiếu áp dụng snapshot final-01, chưa xác nhận dữ liệu live không đổi."
+  ]
+}
