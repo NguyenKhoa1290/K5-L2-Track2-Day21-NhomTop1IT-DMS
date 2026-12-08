@@ -8,7 +8,7 @@ Trạng thái: gói kết quả đã gom, QC Hold, còn review thủ công và p
 
 | Thành viên | Mã học viên | Đóng góp |
 |---|---|---|
-| Nguyễn Đăng Khoa | 2A202603168 | Nhóm trưởng, phụ trách review/phân xử và QC/gom bài, chưa hoàn tất phân xử. |
+| Nguyễn Đăng Khoa | 2A202603168 | Nhóm trưởng, phụ trách review/phân xử và QC/gom bài |
 | Trịnh Xuân Toàn | 2A202603121 | Gán c1 và landmark c1. |
 | Phạm Văn Hùng | 2A202603161 | Gán c2 và landmark c2. |
 | Lê Đức Lượng | 2A202603137 | Gán c3 và landmark c2 theo report đã điền |
